@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Latikaa 💖</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    overflow:hidden;
+    background:linear-gradient(135deg,#ffd6ec,#fff4fa);
+}
+
+.slide{
+    width:100%;
+    height:100vh;
+    display:none;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+    padding:20px;
+    position:relative;
+}
+
+.active{
+    display:flex;
+}
+
+.box{
+    background:rgba(255,255,255,0.5);
+    padding:30px;
+    border-radius:25px;
+    backdrop-filter:blur(10px);
+    box-shadow:0 8px 25px rgba(0,0,0,0.1);
+    max-width:900px;
+}
+
+h1{
+    color:#ff4f8b;
+    margin-bottom:20px;
+    font-size:2.7rem;
+}
+
+p{
+    color:#444;
+    font-size:1.2rem;
+    line-height:1.8;
+}
+
+button{
+    margin-top:25px;
+    padding:14px 30px;
+    border:none;
+    border-radius:12px;
+    background:#ff4f8b;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+input{
+    margin-top:20px;
+    padding:15px;
+    width:260px;
+    border:none;
+    border-radius:12px;
+    text-align:center;
+    font-size:18px;
+}
+
+.photo{
+    width:260px;
+    height:260px;
+    object-fit:cover;
+    border-radius:25px;
+    margin-top:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.2);
+}
+
+.cartoon{
+    font-size:100px;
+    animation:bounce 1s infinite;
+}
+
+@keyframes bounce{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-20px);
+    }
+}
+
+.flower{
+    position:absolute;
+    font-size:35px;
+    animation:float 5s infinite ease-in-out;
+}
+
+@keyframes float{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-15px);}
+    100%{transform:translateY(0);}
+}
+
+.option-btn{
+    margin:15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- FLOWERS -->
+<div class="flower" style="top:5%;left:5%;">🌸</div>
+<div class="flower" style="top:15%;right:8%;">🌷</div>
+<div class="flower" style="bottom:10%;left:10%;">🌹</div>
+<div class="flower" style="bottom:15%;right:12%;">💐</div>
+<div class="flower" style="top:45%;left:2%;">🌺</div>
+<div class="flower" style="top:55%;right:3%;">🌼</div>
+
+<!-- SLIDE 1 -->
+<div class="slide active" id="slide1">
+
+<div class="box">
+
+<h1>Helluuu Latikaa 💖</h1>
+
+<p>
+Guess the password 🌸<br>
+(birthday date h 🤭)
+</p>
+
+<input type="password" id="password" placeholder="Enter password">
+
+<br>
+
+<button onclick="checkPassword()">Unlock 💌</button>
+
+<p id="wrong" style="color:red;margin-top:15px;"></p>
+
+</div>
+
+</div>
+
+<!-- SLIDE 2 -->
+<div class="slide" id="slide2">
+
+<div class="box">
+
+<div class="cartoon">🥳🕺</div>
+
+<h1>Congratulationssss 🎉</h1>
+
+<p>
+You guessed right passwordddd 💖✨
+</p>
+
+<button onclick="nextSlide(3)">Next ➜</button>
+
+</div>
+
+</div>
+
+<!-- SLIDE 3 -->
+<div class="slide" id="slide3">
+
+<div class="box">
+
+<h1>Latikaa Sad Mat Ho Yaar 💗</h1>
+
+<p>
+You did your besttt ❤️<br><br>
+
+Aurr tune bhot mehnat kari 😭<br>
+Par ese sad mat hooo 🫂<br><br>
+
+Tension mat le sab ho jayega ✨<br>
+Achaa college milega bhaiii 💖<br><br>
+
+Koi bharosa kare ya na kare,
+meko pata h ki tune kitni mehnat kari 🫶🏻<br><br>
+
+Ik result woh nhi tha...
+par teri galti nhi h 🥺<br>
+CBSE ki 😤<br><br>
+
+Par sad mat ho sab ho jayega 💐<br><br>
+
+Baaki M hu na to darne ki baat nhi h 😭😭😭😭🥰🥰🥰🥰🫶🏻🫶🏻🫶🏻🫶🏻🧿🧿🧿🧿🫂🫂🫂🫂🫂🕺🕺🕺🕺
+</p>
+
+<button onclick="nextSlide(4)">Next ➜</button>
+
+</div>
+
+</div>
+
+<!-- SLIDE 4 -->
+<div class="slide" id="slide4">
+
+<div class="box">
+
+<h1>Flowers For You 🌸💐🌷🌹</h1>
+
+<img src="flowerphoto.jpg" class="photo">
+
+<p style="margin-top:20px;">
+
+Yele flowerss 🌸🥰<br><br>
+
+Abhii ese lele 😭<br>
+Baad m jab milege tab duga ye wala bouquet 💐<br><br>
+
+Aur flowers bhi 🌷🌹🌸🌺<br><br>
+
+Kyuki tune bhot mehnat kari h 💖<br>
+You deserve flowerssss 🫶🏻<br><br>
+
+(english acchi h ki nhi meri 🥰)
+</p>
+
+<button onclick="nextSlide(5)">Next ➜</button>
+
+</div>
+
+</div>
+
+<!-- SLIDE 5 -->
+<div class="slide" id="slide5">
+
+<div class="box">
+
+<h1>Gift Timeeeee 🎁✨</h1>
+
+<p>
+
+Latikaa tere liye meri taraf se gift 🎁💖<br><br>
+
+Ki teko agle 15 dino tak gussa nhi dilvauga 😭🫂💐✨🧿🥰🕺💖<br><br>
+
+M bhaiii kitna accha gift h ye 😭<br>
+Waahh yaarrr 😂💐✨<br><br>
+
+Thankssssss 💖<br>
+Mention nottt 😎🕺🌸🎁💐✨🥳🥰🫶🏻🧿🫂🌷🌹🌼
+</p>
+
+<button onclick="nextSlide(6)">Next ➜</button>
+
+</div>
+
+</div>
+
+<!-- SLIDE 6 -->
+<div class="slide" id="slide6">
+
+<div class="box">
+
+<h1>Kya aap Milind Verma ke bestff ho? 👀💖</h1>
+
+<button class="option-btn" onclick="yesChoice()">
+Yayayayaaa 💖
+</button>
+
+<button class="option-btn" onclick="noChoice()">
+Noyayayaa 😭
+</button>
+
+<p id="response" style="margin-top:20px;"></p>
+
+<div id="nextAfterYes"></div>
+
+</div>
+
+</div>
+
+<!-- SLIDE 7 -->
+<div class="slide" id="slide7">
+
+<div class="box">
+
+<h1>Congratulationssss 🎉🥳✨💖</h1>
+
+<p>
+
+Aapne puri website dekhliii 😭💐🌸🫶🏻✨🥰🧿🫂🕺🌷🌹💖🎁
+
+</p>
+
+<button onclick="nextSlide(8)">Next ➜</button>
+
+</div>
+
+</div>
+
+<!-- SLIDE 8 -->
+<div class="slide" id="slide8">
+
+<div class="box">
+
+<h1>Byeeee Byeeeeee 💖</h1>
+
+<img src="finalphoto.jpg" class="photo">
+
+<p style="margin-top:20px;">
+
+Milte h apan 🫂💖<br><br>
+
+(Dekh kitna accha photo h 😭<br>
+Smile dekh meri usme hehehehehe 🕺🥰✨)
+</p>
+
+</div>
+
+</div>
+
+<script>
+
+function checkPassword(){
+
+let pass=document.getElementById("password").value;
+
+if(pass==="2311"){
+document.getElementById("slide1").classList.remove("active");
+document.getElementById("slide2").classList.add("active");
+}
+else{
+document.getElementById("wrong").innerText="Wrong password 😭";
+}
+
+}
+
+function nextSlide(num){
+
+document.querySelectorAll(".slide").forEach(slide=>{
+slide.classList.remove("active");
+});
+
+document.getElementById("slide"+num).classList.add("active");
+
+}
+
+function noChoice(){
+
+document.getElementById("response").innerHTML=
+"😭😭 <br><br> Yess click karo jab tak yess click nhi karogi tab tak aage nhi badhega 💔";
+
+document.getElementById("nextAfterYes").innerHTML="";
+
+}
+
+function yesChoice(){
+
+document.getElementById("response").innerHTML=
+"🥳🕺💖<br><br> Yessss ik aap itni acche aadmi ki bestf ho 😭💖<br><br> Kyuki aap bhi acche hooo 🫶🏻✨<br><br> Thankssssss 🌸";
+
+document.getElementById("nextAfterYes").innerHTML=
+'<button onclick="nextSlide(7)">Next ➜</button>';
+
+}
+
+</script>
+
+</body>
+</html>
+
+
